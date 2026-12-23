@@ -1,0 +1,7 @@
+{
+  "version": "0.4.0",
+  "versionCode": 4,
+  "apkUrl": "",
+  "releaseUrl": "https://github.com/garkushapavel-ship-it/-/releases",
+  "releaseNotes": "Initial public update manifest. APK publication will be enabled after signing and repository credentials are configured."
+}
